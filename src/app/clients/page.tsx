@@ -90,7 +90,7 @@ export default function ClientsPage() {
         </div>
 
         <Dialog open={isOpen} onOpenChange={setIsOpen}>
-          <DialogTrigger>
+          <DialogTrigger asChild>
             <Button>새 고객 추가</Button>
           </DialogTrigger>
           <DialogContent>

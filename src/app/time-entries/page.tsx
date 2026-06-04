@@ -164,7 +164,7 @@ export default function TimeEntriesPage() {
         </div>
 
         <Dialog open={isOpen} onOpenChange={setIsOpen}>
-          <DialogTrigger>
+          <DialogTrigger asChild>
             <Button>시간 기록 추가</Button>
           </DialogTrigger>
           <DialogContent className="max-w-md">

@@ -144,7 +144,7 @@ export default function ProjectsPage() {
         </div>
 
         <Dialog open={isOpen} onOpenChange={setIsOpen}>
-          <DialogTrigger>
+          <DialogTrigger asChild>
             <Button>새 프로젝트</Button>
           </DialogTrigger>
           <DialogContent>
